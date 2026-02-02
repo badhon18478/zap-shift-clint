@@ -4,13 +4,13 @@ import Footer from '../pages/Shared/Footer/Footer';
 import NavBar from '../pages/Shared/NavBar/NavBar';
 
 const RootLayout = () => {
-    return (
-        <div className='max-w-7xl mx-auto'>
-            <NavBar></NavBar>
-            <Outlet></Outlet>
-            <Footer></Footer>
-        </div>
-    );
+  return (
+    <div className="max-w-7xl mx-auto space-x-2">
+      <NavBar></NavBar>
+      <Outlet></Outlet>
+      <Footer></Footer>
+    </div>
+  );
 };
 
 export default RootLayout;
